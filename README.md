@@ -1,343 +1,194 @@
-<!-- ========================================================= -->
-<!--                       HERO SECTION                        -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=140&section=header"
-/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1120,50:0F2A4A,100:0EA5E9&height=260&section=header&text=Md.%20Rasel%20Mahmud&fontSize=58&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&desc=Network%20%26%20Security%20Engineer%20%C2%B7%20Federated%20Learning%20Researcher&descSize=18&descAlignY=64&animation=fadeIn" width="100%" />
 
 <h1 align="center">Md. Rasel Mahmud</h1>
 
-<h3 align="center">Network & Security Engineer | FL/DL Researcher</h3>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Securing+networks+and+intelligent+systems;Researching+Federated+Graph+Neural+Networks;Detecting+intrusions+under+concept+drift;Designing+reliable+Cisco+network+architectures;Shipping+clean+full-stack+products" alt="Typing animation" />
 
-</div>
+<br><br>
 
-<div align="center">
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:raselmahmud.seu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 
-<img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Securing+networks+and+intelligent+systems+%F0%9F%9B%A1%EF%B8%8F;Researching+Federated+Learning+%F0%9F%A4%96;Building+Graph+Neural+Networks+for+Intrusion+Detection+%F0%9F%A7%A0;Designing+and+troubleshooting+Cisco+networks+%F0%9F%8C%90;Building+modern+full-stack+web+apps+%F0%9F%9A%80;Always+learning.+Always+building.+%F0%9F%94%A5"
-/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit-0EA5E9?style=for-the-badge&labelColor=0F172A" />
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" />
-</a>
-
-<a href="mailto:raselmahmud.seu@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" />
-</a>
-
-<a href="YOUR_RESUME_URL">
-<img src="https://img.shields.io/badge/Resume-Download-22C55E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0F172A" />
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0EA5E9&style=flat-square" />
+<img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-10B981?style=flat-square" />
 
 </div>
 
----
+<br>
 
-<!-- ========================================================= -->
-<!--                       ABOUT ME                            -->
-<!-- ========================================================= -->
+## ◆ Introduction
 
-# 👨‍💻 About Me
+```python
+class RaselMahmud:
+    role      = "Network & Security Engineer"
+    research  = ["Federated Learning", "Graph Neural Networks", "Intrusion Detection"]
+    currently = "Researching drift-aware federated IDS"
+    based_in  = "Dhaka, Bangladesh"
+    languages = ["Bengali", "English"]
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### Hey there! I'm Rasel 👋
-
-I'm a **Computer Science & Engineering student at Southeast University** (CGPA **3.93 / 4.00**, graduating January 2027), specializing in **Network & Security Engineering**, **Federated Learning (FL)** and **Deep Learning (DL)** research.
-
-I currently work as a **Network & Security Intern at Thakral Information Systems Pvt. Ltd.**, where I support network configuration, monitoring, troubleshooting, firewall management and vulnerability identification.
-
-I'm passionate about **privacy-preserving machine learning**, **intrusion detection** and **intelligent, secure systems**, and I also enjoy building clean full-stack web applications.
-
-```text
-* 🌐 Computer Networking (Cisco / CCNA concepts)
-* 🔐 Network Security & Intrusion Detection Systems
-* 🤖 Federated Learning & Deep Learning
-* 🕸️ Graph Neural Networks & Concept Drift
-* 📡 Network Traffic Analysis
-* 💻 Full-Stack Web Development
-* 📚 Research & Technical Learning
+    def mission(self):
+        return "Build secure, resilient and intelligent systems that protect people's data."
 ```
 
-</td>
-</tr>
-</table>
+<br>
 
----
-
-# 🎓 Education
-
-| Year | Degree | Institution | Result |
-|------|--------|-------------|--------|
-| 2023 – Jan 2027 (Expected) | **B.Sc. in Computer Science & Engineering** | Southeast University | CGPA: **3.93 / 4.00** |
-| 2020 | Higher Secondary Certificate (HSC), Science | Dania College | GPA: **5.00 / 5.00** |
-| 2018 | Secondary School Certificate (SSC), Science | Kamalapur Sher-E-Bangla Railway School and College | GPA: **4.78 / 5.00** |
-
----
-
-# 💼 Experience
-
-### 🛡️ Network & Security Intern — *Thakral Information Systems Pvt. Ltd.*
-`November 2026 – Present`
-
-- Supporting network configuration, monitoring and troubleshooting to keep networks stable and efficient.
-- Assisting with network security activities, firewall management and vulnerability identification.
-
----
-
-# 🛠️ Tech Stack
-
-### 🌐 Computer Networking
-
-<div align="center">
-
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![OSI Model](https://img.shields.io/badge/OSI%20Model-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![VLAN](https://img.shields.io/badge/VLANs-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![OSPF](https://img.shields.io/badge/OSPF-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![RIP](https://img.shields.io/badge/RIP-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![NAT/PAT](https://img.shields.io/badge/NAT%20%2F%20PAT-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![DHCP](https://img.shields.io/badge/DHCP-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![DNS](https://img.shields.io/badge/DNS-0EA5E9?style=for-the-badge&labelColor=0F172A)
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0F172A)
-![GNS3](https://img.shields.io/badge/GNS3-1E293B?style=for-the-badge&labelColor=0F172A)
-![EVE-NG](https://img.shields.io/badge/EVE--NG-1E293B?style=for-the-badge&labelColor=0F172A)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0F172A)
-
-</div>
-
-### 🤖 Deep Learning & Federated Learning
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,numpy,pandas,opencv" />
-
-![Flower](https://img.shields.io/badge/Flower%20(FL)-F2B84B?style=for-the-badge&labelColor=0F172A)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=0F172A)
-![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white&labelColor=0F172A)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=0F172A)
-
-</div>
-
-### 💻 Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts" />
-
-</div>
-
-### 🌐 Web Development
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,nodejs,express,firebase,supabase" />
-
-</div>
-
-### 🗄️ Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-
-</div>
-
-### 🔧 Tools & Platforms
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux,ubuntu,windows,figma,vercel" />
-
-</div>
-
----
-
-# 📌 What I Do
+## ◆ Focus Areas
 
 <table>
 <tr>
+<td width="33%" valign="top">
 
-<td width="33%" align="center">
-
-## 🌐 Networking & Security
-
-Designing, simulating and troubleshooting enterprise-style networks with VLANs, routing, NAT and DHCP, and analyzing traffic with Wireshark.
+### 🛡️ Network Security
+Firewall management, vulnerability identification, traffic analysis and hardening of enterprise networks.
 
 </td>
+<td width="33%" valign="top">
 
-<td width="33%" align="center">
-
-## 🤖 FL & Deep Learning Research
-
-Researching privacy-preserving, federated and graph-based learning for intrusion detection under Non-IID data and concept drift.
+### 🧠 Federated Learning
+Privacy-preserving, graph-based intrusion detection that adapts to Non-IID data and evolving attacks.
 
 </td>
+<td width="33%" valign="top">
 
-<td width="33%" align="center">
-
-## 💻 Full-Stack Development
-
-Building responsive, production-style web applications with React, Next.js, Node.js, Tailwind CSS, Firebase and Supabase.
+### 🌐 Network Engineering
+Routing, switching, VLANs and services designed, simulated and troubleshot across multi-site topologies.
 
 </td>
-
 </tr>
 </table>
 
----
+<br>
 
-# 🔬 Thesis
-
-### 🛡️ The Entanglement of Spatial Non-IID Variance and Temporal Concept Drift in Federated Graph Neural Networks for Intrusion Detection
-
-`Federated Learning` `Graph Neural Networks` `Deep Learning` `Concept Drift` `Non-IID` `TGN`
-
-- Investigating federated intrusion detection under **cross-client Non-IID data** and **temporal concept drift**.
-- Designing a framework that distinguishes **client-level heterogeneity** from **changing network-traffic attack patterns**.
-- Exploring adaptive graph representation, drift detection and **continual learning** for evolving attacks.
-- Proposing mechanisms that adapt to new threats while **preserving previously learned intrusion knowledge**.
-
----
-
-# 🚀 Featured Projects
-
-### 🌐 Network Design and Analysis Using Cisco Packet Tracer
-Designed and simulated a multi-router topology connecting departments and remote offices, with VLANs, trunk links, inter-VLAN routing, DHCP, OSPF, RIP, NAT, DNS and HTTP/HTTPS services, plus connectivity testing and troubleshooting.
-
-`Cisco Packet Tracer` `VLAN` `OSPF` `RIP` `NAT` `DHCP` `DNS`
-
----
-
-### 📡 Network Protocol Analysis and Reliable Data Transmission Simulation
-Analyzed IPv4 headers, fragmentation, TTL and ICMP behavior with Wireshark and Traceroute, and simulated **Selective Repeat ARQ**, comparing it against Stop-and-Wait and Go-Back-N.
-
-`Wireshark` `TCP/IP` `IPv4` `ICMP` `Traceroute` `ARQ`
-
----
-
-### 🛒 NexoraBD — Full-Stack E-Commerce Platform
-A responsive e-commerce platform with secure authentication, user management, database operations via Supabase, reusable UI components, dynamic routing and form validation.
-
-`React.js` `Next.js` `Tailwind CSS` `Node.js` `Express.js` `Firebase` `TypeScript` `Supabase`
-
----
-
-### 📚 Online Education System
-A Bangla-first learning platform for SSC and HSC students with subject-wise materials, chapter notes, board questions, online exams (MCQ, creative, model tests), leaderboards, exam notices and AI-powered features.
-
-`React.js` `Next.js` `Tailwind CSS` `Node.js` `Firebase` `TypeScript` `Supabase`
-
----
-
-### 🔥 Obstacle Avoiding and Fire Neutralizer Robot
-An autonomous Arduino UNO robot that avoids obstacles, detects fire with flame sensors, and extinguishes it automatically using a water pump, servo and DC motors.
-
-`Arduino UNO` `Embedded C/C++` `Ultrasonic Sensor` `Flame Sensor` `Robotics`
-
----
-
-### 🏢 3D Residential Building Visualization
-A realistic 3D building environment with lighting, shading, projections, interactive camera controls, animated ceiling fans, interiors, balconies, boundary walls and a 3D car.
-
-`C++` `OpenGL` `GLFW` `GLM` `GLSL` `Computer Graphics`
-
----
-
-# 🧪 Research Interests
+## ◆ Tech Arsenal
 
 <div align="center">
 
-![FL](https://img.shields.io/badge/Federated%20Learning-0EA5E9?style=for-the-badge&labelColor=0F172A)
-![DL](https://img.shields.io/badge/Deep%20Learning-8B5CF6?style=for-the-badge&labelColor=0F172A)
-![IDS](https://img.shields.io/badge/Intrusion%20Detection-EF4444?style=for-the-badge&labelColor=0F172A)
-![Traffic](https://img.shields.io/badge/Network%20Traffic%20Analysis-22C55E?style=for-the-badge&labelColor=0F172A)
-![Security](https://img.shields.io/badge/Network%20Security-F59E0B?style=for-the-badge&labelColor=0F172A)
-![Networking](https://img.shields.io/badge/Computer%20Networking-0A66C2?style=for-the-badge&labelColor=0F172A)
-
-</div>
-
----
-
-# 🌍 Languages & Interests
-
-- 🗣️ **Languages:** Bengali (Native) · English (Professional Working Proficiency)
-- 🎯 **Interests:** Programming · Computer Networking · Reading Technical Articles · Sports & Traveling · Music & Podcasts
-
----
-
-# 🤝 Let's Connect
-
-I'm always happy to connect with engineers, researchers, students and technology enthusiasts.
-
-<div align="center">
-
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-0EA5E9?style=for-the-badge&labelColor=0F172A" />
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" />
-</a>
-
-<a href="mailto:raselmahmud.seu@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" />
-</a>
+| | |
+|:--|:--|
+| **Networking** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![GNS3](https://img.shields.io/badge/GNS3-0F172A?style=flat-square) ![EVE-NG](https://img.shields.io/badge/EVE--NG-0F172A?style=flat-square) ![OSPF](https://img.shields.io/badge/OSPF-0EA5E9?style=flat-square) ![VLAN](https://img.shields.io/badge/VLAN-0EA5E9?style=flat-square) ![NAT](https://img.shields.io/badge/NAT-0EA5E9?style=flat-square) |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,numpy,pandas,opencv" /> |
+| **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,firebase,supabase" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts" /> |
+| **Data & Tools** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,linux,vscode,figma,vercel" /> |
 
 </div>
 
 <br>
 
-<div align="center">
+## ◆ Featured Work
 
-### 💬 Open to internships, collaboration, research ideas and interesting projects.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</div>
+### 🔬 Federated Graph IDS
+Research on federated intrusion detection with Temporal Graph Networks, separating client-level Non-IID variance from temporal concept drift, with continual learning to retain prior knowledge.
 
----
+`Federated Learning` `GNN` `TGN` `Concept Drift`
 
-# 🐍 Contribution Activity
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+### 🌐 Enterprise Network Design
+Multi-router, multi-department topology with VLANs, inter-VLAN routing, OSPF, RIP, DHCP, NAT, DNS and HTTP/HTTPS services.
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+`Cisco Packet Tracer` `OSPF` `VLAN` `NAT`
 
-</div>
+<a href="YOUR_REPO_LINK">View repository →</a>
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### 📡 Protocol Analysis & Reliable Transmission
+Wireshark analysis of IPv4, ICMP and fragmentation, plus a Selective Repeat ARQ simulation benchmarked against Stop-and-Wait and Go-Back-N.
 
-### ⚡ Thanks for visiting my profile!
+`Wireshark` `TCP/IP` `ARQ`
 
-**If you like my work, feel free to ⭐ some repositories.**
+<a href="YOUR_REPO_LINK">View repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 NexoraBD
+Full-stack e-commerce platform with secure authentication, dynamic routing, validated forms and reusable UI components.
+
+`Next.js` `TypeScript` `Tailwind` `Supabase`
+
+<a href="YOUR_REPO_LINK">Repository</a> · <a href="YOUR_LIVE_LINK">Live demo →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 Online Education Platform
+Bangla-first learning platform for SSC/HSC students with notes, board questions, online exams, leaderboards and AI-powered assistance.
+
+`Next.js` `Firebase` `Supabase` `AI`
+
+<a href="YOUR_REPO_LINK">Repository</a> · <a href="YOUR_LIVE_LINK">Live demo →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔥 Fire-Neutralizer Robot & 3D Visualization
+Autonomous Arduino robot for obstacle avoidance and fire extinguishing, and a C++/OpenGL 3D residential building with lighting and interactive camera.
+
+`Arduino` `Embedded C` `OpenGL` `GLSL`
+
+<a href="YOUR_REPO_LINK">View repositories →</a>
+
+</td>
+</tr>
+</table>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=120&section=footer"/>
+## ◆ GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=0EA5E9&ring_color=0EA5E9&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0B1120&stroke=1E293B&ring=0EA5E9&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0B1120&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&area_color=0EA5E9&hide_border=true" width="100%" />
+
+</div>
+
+<br>
+
+## ◆ Currently
+
+- 🔭 Advancing my thesis on drift-aware federated graph neural networks for intrusion detection
+- 🛡️ Interning in network & security operations at **Thakral Information Systems**
+- 🎓 Final-year B.Sc. in CSE at **Southeast University**
+- 🤝 Open to research collaboration, internships and security-focused projects
+
+<br>
+
+## ◆ Let's Connect
+
+<div align="center">
+
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:raselmahmud.seu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:0F2A4A,100:0B1120&height=110&section=footer" width="100%" />
 
 </div>
