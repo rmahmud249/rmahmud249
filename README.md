@@ -7,7 +7,7 @@
 <div align="center">
 
 <img
-src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=230&section=header&text=Rasel%20Mahmud&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=230&section=header&text=Rasel%20Mahmud&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Network & Security Engineer%20%7C%20FL%2FDL%20Enthusiast&descAlignY=58&descSize=18"
 />
 
 </div>
