@@ -30,11 +30,7 @@ Dhaka, Bangladesh · Open to Opportunities
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student at **Southeast University**, Bangladesh, with a CGPA of **3.93 / 4.00**, expecting to graduate in January 2027.
-
-My interests lie at the intersection of **Network Security, Privacy-Preserving Machine Learning, and Intrusion Detection Systems**.
-
-I enjoy combining theoretical research with practical engineering, particularly in network configuration, traffic analysis, security monitoring, and intelligent threat detection.
+I'm a Computer Science and Engineering student at **Southeast University**, Bangladesh, with a CGPA of **3.93 / 4.00**, expecting to graduate in January 2027. My interests lie at the intersection of **Network Security, Privacy-Preserving Machine Learning, and Intrusion Detection Systems**. I enjoy combining theoretical research with practical engineering, particularly in network configuration, traffic analysis, security monitoring, and intelligent threat detection.
 
 - 🔬 **Research:** Federated Graph Neural Networks for Intrusion Detection
 - 💼 **Experience:** Network & Security Intern at Thakral Information Systems
