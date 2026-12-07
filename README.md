@@ -40,7 +40,7 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="100%" valign="top">
 
 ### Hello, I'm Rasel Mahmud! 👋
 
@@ -57,23 +57,6 @@ I enjoy exploring how intelligent systems can improve network security, detect e
 - 🧠 Interested in IDS, Non-IID Learning, and Concept Drift
 - 📍 Dhaka, Bangladesh
 - 📫 raselmahmud.seu@gmail.com
-
-</td>
-<td width="38%" valign="center">
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rmahmud249&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" width="100%" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/CGPA-3.93%2F4.00-2563EB?style=for-the-badge" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-NETWORK%20%26%20SECURITY-0F172A?style=for-the-badge" />
-
-</div>
 
 </td>
 </tr>
