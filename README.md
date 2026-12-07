@@ -40,15 +40,11 @@
 
 <table>
 <tr>
-<td width="100%" valign="top">
+<td width="100%" align="justify" valign="top">
 
 ### Hello, I'm Rasel Mahmud! 👋
 
-I'm a final-year **Computer Science & Engineering student at Southeast University**, Bangladesh, with a CGPA of **3.93 / 4.00**, expecting to graduate in January 2027.
-
-My technical interests lie at the intersection of **Network Engineering, Cybersecurity, and Privacy-Preserving Machine Learning**.
-
-I enjoy exploring how intelligent systems can improve network security, detect emerging cyber threats, and adapt to evolving attack patterns.
+I'm a final-year **Computer Science & Engineering student at Southeast University**, Bangladesh, with a CGPA of **3.93 / 4.00**, expecting to graduate in January 2027. My technical interests lie at the intersection of **Network Engineering, Cybersecurity, and Privacy-Preserving Machine Learning**. I enjoy exploring how intelligent systems can improve network security, detect emerging cyber threats, and adapt to evolving attack patterns.
 
 - 🎓 B.Sc. in Computer Science & Engineering
 - 🔬 Researching Federated Graph Neural Networks
