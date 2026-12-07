@@ -30,10 +30,6 @@
 <img src="https://img.shields.io/badge/Resume-0F172A?style=for-the-badge&logo=readthedocs&logoColor=white" />
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=rmahmud249&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
-
 </div>
 
 ---
