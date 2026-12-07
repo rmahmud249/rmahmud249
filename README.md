@@ -1,100 +1,107 @@
-# 👋 Hi, I'm Md. Rasel Mahmud
+<div align="center">
+
+# Md. Rasel Mahmud
+
+**Computer Science & Engineering Graduate**
+Network & Security · Federated Learning · Intrusion Detection
+
+📍 Dhaka, Bangladesh &nbsp;·&nbsp; 🟢 Open to opportunities
+
+<a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:raselmahmud.seu@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-0F172A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+
+</div>
+
+<br/>
+
+## About
+
+I'm a final-year CSE student at **Southeast University** (CGPA **3.93 / 4.00**, graduating January 2027). My work sits at the intersection of **privacy-preserving machine learning** and **network security**, backed by hands-on Cisco networking experience: VLANs, routing, switching, and troubleshooting.
+
+|  |  |
+|---|---|
+| 🔬 **Researching** | Federated Graph Neural Networks for intrusion detection |
+| 💼 **Interning** | Network & Security Intern at Thakral Information Systems |
+| 🎯 **Interested in** | IDS, network traffic analysis, continual learning |
+| 📫 **Reach me at** | raselmahmud.seu@gmail.com |
+
+<br/>
+
+## Research
+
+**Thesis:** *The Entanglement of Spatial Non-IID Variance and Temporal Concept Drift in Federated Graph Neural Networks for Intrusion Detection*
+
+A framework that separates client-level data heterogeneity from evolving attack patterns, using adaptive graph representation, drift detection, and continual learning, so models adapt to new threats without forgetting earlier intrusion knowledge.
+
+`Federated Learning` `Graph Neural Networks` `Concept Drift` `Non-IID` `TGN`
+
+<br/>
+
+## Tech Stack
+
+**Machine Learning**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,numpy,pandas,opencv,jupyter&perline=7" alt="ML stack"/>
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts&perline=7" alt="Languages"/>
+
+**Web**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,firebase,supabase,mongodb,mysql&perline=9" alt="Web stack"/>
+
+**Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,figma,vercel,arduino&perline=8" alt="Tools"/>
+
+**Networking:** TCP/IP · OSI · VLAN · DHCP · DNS · NAT · RIP · OSPF · Cisco Packet Tracer · GNS3 · EVE-NG · Wireshark
+
+<br/>
+
+## Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **[Network Design & Analysis](https://github.com/rmahmud249/REPO-NAME)** | Multi-router topology with VLANs, inter-VLAN routing, DHCP, OSPF/RIP, NAT, and DNS | Cisco Packet Tracer |
+| **[Protocol Analysis & Reliable Transmission](https://github.com/rmahmud249/REPO-NAME)** | IPv4/ICMP analysis in Wireshark; Selective Repeat ARQ compared with Stop-and-Wait and Go-Back-N | Wireshark, TCP/IP |
+| **[Nexorabd E-Commerce](https://github.com/rmahmud249/REPO-NAME)** | Full-stack store with secure auth, user management, and dynamic routing | Next.js, React, Supabase |
+| **[Online Education System](https://github.com/rmahmud249/REPO-NAME)** | Bangla-first SSC/HSC platform with exams, leaderboards, and AI features | Next.js, Firebase |
+| **[Fire Neutralizer Robot](https://github.com/rmahmud249/REPO-NAME)** | Autonomous robot for obstacle avoidance and fire extinguishing | Arduino, Embedded C |
+| **[3D Building Visualization](https://github.com/rmahmud249/REPO-NAME)** | Interactive 3D scene with lighting, shading, and camera controls | C++, OpenGL |
+
+<br/>
+
+## Experience & Education
+
+**Network & Security Intern** · Thakral Information Systems Pvt. Ltd. · *Nov 2026 – Present*
+Cisco CLI troubleshooting, VLANs, subnetting, routing, and switching.
+
+**B.Sc. in Computer Science & Engineering** · Southeast University · *2023 – Jan 2027 (Expected)* · CGPA 3.93 / 4.00
+
+**HSC (Science)** · Dania College · *2020* · GPA 5.00 / 5.00
+
+**SSC (Science)** · Kamalapur Sher-E-Bangla Railway School and College · *2018* · GPA 4.78 / 5.00
+
+<br/>
+
+## GitHub Activity
 
 <div align="center">
 
-### Network & Security Engineer | Cisco Networking | Cybersecurity Enthusiast
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rmahmud249&show_icons=true&theme=default&hide_border=true&title_color=0F172A&icon_color=2563EB" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmahmud249&layout=compact&theme=default&hide_border=true&title_color=0F172A" alt="Top languages"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Network+%26+Security+Engineer;Cisco+Networking+Enthusiast;Routing+%26+Switching;Federated+Learning+Researcher;Exploring+Cybersecurity+%26+AI" />
+</div>
 
-<img src="https://img.shields.io/badge/Network-Engineering-0078D4?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Cybersecurity-Enthusiast-00C853?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI-Research-8A2BE2?style=for-the-badge" />
+<br/>
 
----
+<div align="center">
 
-## 🚀 ABOUT ME
+**Open to research collaborations, network and security roles, and internships.**
 
-Computer Science & Engineering student at **Southeast University**, passionate about Network Engineering, Cybersecurity, Artificial Intelligence, and Research.
+<a href="mailto:raselmahmud.seu@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch"/></a>
 
-Currently working as a **Network & Security Intern at Thakral Information Systems Pvt. Ltd.**
-
-🌐 Exploring Computer Networking, Routing, Switching & Network Security.
-
-🔧 Practicing Cisco CLI, VLANs, Subnetting, OSPF, RIP, DHCP and NAT.
-
-🛡️ Interested in Network Security, Traffic Analysis and Intrusion Detection Systems.
-
-🧠 Researching Federated Learning, Graph Neural Networks and Deep Learning.
-
-🎓 B.Sc. in Computer Science & Engineering | CGPA: 3.93/4.00
-
----
-
-## 🛠️ TECHNICAL SKILLS
-
-### 🌐 Networking & Security
-
-<img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/VLAN-0078D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OSPF-0066CC?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RIP-008080?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DHCP-D2691E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NAT%2FPAT-555555?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-
-### 🔧 Networking Tools
-
-<img src="https://skillicons.dev/icons?i=linux" />
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/GNS3-333333?style=for-the-badge" />
-<img src="https://img.shields.io/badge/EVE--NG-0078D4?style=for-the-badge" />
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript" />
-
-### 🌍 Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,nodejs,express,firebase" />
-
-### 🤖 AI & Research
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-
-<img src="https://img.shields.io/badge/Federated_Learning-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Graph_Neural_Networks-FF6F00?style=for-the-badge" />
-
-### 🗄️ Database & Development Tools
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,figma,ubuntu" />
-
----
-
-## 💼 PROFESSIONAL EXPERIENCE
-
-### Network & Security Intern
-
-**Thakral Information Systems Pvt. Ltd.**
-
-November 2026 – Present
-
-• Network connectivity testing and troubleshooting.
-
-• Cisco CLI commands and networking configurations.
-
-• VLANs, IP addressing and subnetting.
-
-• Routing and Switching fundamentals.
-
----
-
-## 📌 FEATURED PROJECTS
-
-### 🌐 01. Network Design and Analysis Using Cisco Packet Tracer
-
-Designed and simulated multi-router network topologies with VLANs, trunk links, Inter-VLAN Routing, DHCP, OSPF, RIP, NAT, DNS and HTTP/HTTPS.
-
-### 🔍 02. Network Protocol Analysis and Reliable Data Transmission
-
-Analyzed IPv4 packet structures using
+</div>
